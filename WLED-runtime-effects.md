@@ -28,7 +28,7 @@ NOTE: Currently selecting runtime effects repeatedly will cause a crash / reboot
 To change or add effects:
 
 * Select effect called ‘Runtime effect’. The default effect will be executed
-* Change a runtime effect: Go to the Segments tab. The name of the segment defines the filename of the effect to run. the program file (without .json) you want to run, if no name is given the default effect wled1(.json) will be used 
+* Change a runtime effect: Go to the Segments tab. The name of the segment defines the filename of the effect to run. the program file (without .json) you want to run, if no name is given the default effect default(.json) will be used 
 
 # Current status
 * Only 1 segment
