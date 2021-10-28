@@ -20,21 +20,20 @@ As this is new functionality the existing WLED user interface is used without mo
 The following steps are needed to run a runtime effect:
 
 * Upload files to /edit: The definition file wled.json and wled1.wled should be uploaded at minimal (you can find them [here](https://github.com/ewoudwijma/ARTI))
-* Select effect called ‘Runtime effect’. The default effect will be executed
-* Change a runtime effect: Go to the Segments tab. The name of the segment defines the filename of the effect to run. the program file (without .json) you want to run, if no name is given the default effect wled1(.json) will be used 
+* Upload this presets.json file to get presets for current examples pre loaded. To change or add effects:
+** Select effect called ‘Runtime effect’. The default effect will be executed
+** Change a runtime effect: Go to the Segments tab. The name of the segment defines the filename of the effect to run. the program file (without .json) you want to run, if no name is given the default effect wled1(.json) will be used 
 
 # Current status
-Only 1 segment
-No sliders
-Crash if selected again (code review needed)
-Develop step by step
+* Only 1 segment
+* No sliders
+* Crash if selected again
+* Run only simple programs. As this tool is developed step by step, more complex programs can be run later.
 
 # How it works in detail
-arti
 
-The program file contains commands which adhere to a standard. These commands are specified in a definition file and contains commands like renderFrame, setPixelcolor, for loops etc. By this we can create and further develop our own WLED language. There can exist multiple definition files, a program file always adheres to one definition file. Another definition file can be created if you want to run commands in another language.
-
-
+The program file contains commands which adhere to a standard. These commands are specified in a definition file. By this we can create and further develop our own WLED language.
+To run this, a tool called Arduino Real Time Interpreter ([ARTI](https://github.com/ewoudwijma/ARTI)) is used. Actually this tool has been made to make runtime effects possible in WLED but can also be used without WLED. The tool is build using compiler technology and can support not only the WLED definition file but 'any' definition file. Another definition file can be created if you want to run commands in another coding language.
 
 # More
 Sr vs ac
