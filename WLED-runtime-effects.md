@@ -15,7 +15,7 @@ The program file contains structures like if statements, for loops, assignments,
 
 # User interface
 
-As this is new functionality the existing WLED user interface is used without modifications. In the future changes can be made to make things easier. Currently Runtime effects are build in WLED Soundreactive, latest dev version. See [here](https://github.com/MoonModules/WLED/wiki/Hardware#software)how to compile or install a precompiled bin. (REMARK: Not available yet!!)
+As this is new functionality the existing WLED user interface is used without modifications. In the future changes can be made to make things easier. Currently Runtime effects are build in WLED Soundreactive, latest dev version. See [here](https://github.com/MoonModules/WLED/wiki/Hardware#software) how to compile or install a precompiled bin. (REMARK: Not available yet!!)
 
 The following steps are needed to run a runtime effect:
 
