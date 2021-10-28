@@ -21,7 +21,8 @@ The following steps are needed to run a runtime effect:
 
 * Upload files to /edit: The definition file wled.json and wled1.wled should be uploaded at minimal (you can find them [here](https://github.com/ewoudwijma/ARTI))
 * Upload this presets.json file to get presets for current examples pre loaded. 
-* Select one of the presets. NOTE: Currently selecting runtime effects repeatedly will cause a crash / reboot. There must be a memory leak somewhere which has not been found yet...
+* Select one of the presets. 
+NOTE: Currently selecting runtime effects repeatedly will cause a crash / reboot. There must be a memory leak somewhere which has not been found yet...
 
 To change or add effects:
 
