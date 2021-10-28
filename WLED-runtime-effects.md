@@ -3,8 +3,11 @@
 # Runtime effects
 
 Runtime effects are effects which are not hard coded but specified by a file (program file).
+
 The big advantage of this is that effects are not limited by what is made by WLED programmers but anybody can create effects without releasing a new version of WLED.
+
 The big disadvantage is that the file needs to be loaded, examined and then run in real time. This takes more time then coding it directly into the WLED code.
+
 Another disadvantage is that this software is currently (November, 2021) 'experimental' meaning that it has just been released and is not finished by far. As this is open source I hope we will jointly develop this further.
 
 # How it works
