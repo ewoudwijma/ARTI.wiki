@@ -2,12 +2,16 @@
 
 Runtime effects are effects which are not hard coded but specified by a file (program file).
 The big advantage of this is that effects are not limited by what is made by WLED programmers but anybody can create effects without releasing a new version of WLED.
+The big disadvantage is that the file needs to be loaded, examined and then run in real time. This takes more time then coding it directly into the WLED code.
+Another disadvantage is that this software is currently (November, 2021) 'experimental' meaning that it has just been released and is not finished by far. As this is open source I hope we will jointly develop this further.
 
 # How it works
 
-Program files are uploaded to the file system of WLED and after you select a runtime effect, the file is opened and it’s content is examined and executed. If you want to change the effect, you change the file and upload and run it again. 
+Program files are uploaded to the file system of WLED (/edit) and after you select a runtime effect, the file is opened, it’s content is examined and executed. If you want to change the effect, you change the file and upload and run it again. 
 
-The program file contains commands which adhere to a standard. These commands are specified in a definition file and contains commands like renderFrame, setPixelcolor, for loops etc. By this we can create and further develop our own WLED language. There can exist multiple definition files, a program file always adheres to one definition file. Another definition file can be created if you want to run commands in another language.
+The program file contains structures like if statements, for loops, assignments, calls (e.g. renderFrame) etc., commands like setPixelcolor and variables like ledCount. Examples can be found here.
+
+By this we can create and further develop our own WLED language. There can exist multiple definition files, a program file always adheres to one definition file. Another definition file can be created if you want to run commands in another language.
 
 # User interface
 
@@ -27,6 +31,10 @@ Develop step by step
 
 # How it works in detail
 arti
+
+The program file contains commands which adhere to a standard. These commands are specified in a definition file and contains commands like renderFrame, setPixelcolor, for loops etc. By this we can create and further develop our own WLED language. There can exist multiple definition files, a program file always adheres to one definition file. Another definition file can be created if you want to run commands in another language.
+
+
 
 # More
 Sr vs ac
