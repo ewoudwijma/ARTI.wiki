@@ -42,5 +42,4 @@ The program file contains commands which adhere to a standard. These commands ar
 To run this, a tool called Arduino Real Time Interpreter ([ARTI](https://github.com/ewoudwijma/ARTI)) is used. Actually this tool has been made to make runtime effects possible in WLED but can also be used without WLED. The tool is build using compiler technology and can support not only the WLED definition file but 'any' definition file. Another definition file can be created if you want to run commands in another coding language.
 
 # More
-Sr vs ac
-Presets.json
+* Sr vs ac
