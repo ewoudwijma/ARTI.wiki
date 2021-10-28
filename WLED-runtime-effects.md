@@ -9,13 +9,11 @@ Another disadvantage is that this software is currently (November, 2021) 'experi
 
 Program files are uploaded to the file system of WLED (/edit) and after you select a runtime effect, the file is opened, it’s content is examined and executed. If you want to change the effect, you change the file and upload and run it again. 
 
-The program file contains structures like if statements, for loops, assignments, calls (e.g. renderFrame) etc., commands like setPixelcolor and variables like ledCount. Examples can be found here.
-
-By this we can create and further develop our own WLED language. There can exist multiple definition files, a program file always adheres to one definition file. Another definition file can be created if you want to run commands in another language.
+The program file contains structures like if statements, for loops, assignments, calls (e.g. renderFrame) etc., commands like setPixelcolor and variables like ledCount. Examples can be found [here](https://github.com/ewoudwijma/ARTI/tree/main/Examples).
 
 # User interface
 
-As this is new functionality the existing WLED user interface is used. In the future changes can be made to make things easier.
+As this is new functionality the existing WLED user interface is used without modifications. In the future changes can be made to make things easier.
 
 WLED sr 0.13bx should be used. Bins can be downloaded here (or compile…)
 
