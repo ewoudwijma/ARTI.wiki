@@ -19,7 +19,7 @@ As this is new functionality the existing WLED user interface is used without mo
 
 The following steps are needed to run a runtime effect:
 
-* Upload files to /edit: The definition file wled.json and wled1.wled should be uploaded at minimal (you can find them [here](https://github.com/ewoudwijma/ARTI))
+* Upload files to /edit: The definition file wled.json and default.wled should be uploaded at minimal (you can find them [here](https://github.com/ewoudwijma/ARTI))
 * Upload this presets.json file to get presets for current examples pre loaded. 
 * Select one of the presets. 
 
