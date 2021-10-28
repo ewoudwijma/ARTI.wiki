@@ -15,9 +15,9 @@ The program file contains structures like if statements, for loops, assignments,
 
 As this is new functionality the existing WLED user interface is used without modifications. In the future changes can be made to make things easier. Currently Runtime effects are build in WLED Soundreactive, latest dev version. See [here](https://github.com/MoonModules/WLED/wiki/Hardware#software)how to compile or install a precompiled bin. (REMARK: Not available yet!!)
 
-program files and definition files are uploaded using /edit. The definition file wled.json and wled1.wled should be uploaded at minimal (you can find them here)
-One new effect is created called ‘Runtime effect’
-The name of the segment of this effect should be the same as the program file (without .json) you want to run, if no name is given the default effect wled1(.json) will be used 
+* program files and definition files are uploaded using /edit. The definition file wled.json and wled1.wled should be uploaded at minimal (you can find them here)
+* One new effect is created called ‘Runtime effect’
+* The name of the segment of this effect should be the same as the program file (without .json) you want to run, if no name is given the default effect wled1(.json) will be used 
 
 # Current status
 Only 1 segment
