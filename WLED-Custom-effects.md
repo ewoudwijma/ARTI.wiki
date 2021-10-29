@@ -14,7 +14,7 @@ Another disadvantage is that this software is currently (November, 2021) 'experi
 
 Program files are uploaded to the file system of WLED (/edit) and after selecting effect 'Custom effect ֍', the file is opened, it’s content is examined and executed. If you want to change the effect, you change the file and upload and run it again.
 
-The programfile contains structures like if statements, for loops, assignments, calls (e.g. renderFrame) etc., commands like setPixelcolor and variables like ledCount. Examples can be found [here](https://github.com/ewoudwijma/ARTI/tree/main/Examples).
+The program file contains structures like if statements, for loops, assignments, calls (e.g. renderFrame) etc., commands like setPixelcolor and variables like ledCount. Examples can be found [here](https://github.com/ewoudwijma/ARTI/tree/main/Examples).
 
 # User interface
 
@@ -30,7 +30,7 @@ NOTE: Currently selecting Custom effects repeatedly will cause a crash / reboot.
 
 To change or add effects:
 
-* Select effect called ‘Custom effect’. The default effect will be executed
+* Select effect ‘Custom effect ֍’ in the effects tab. The default effect will be executed
 * Change a Custom effect: Go to the Segments tab. The name of the segment defines the filename of the effect to run. the program file (without .json) you want to run, if no name is given the default effect default(.json) will be used 
 
 # Current status
@@ -43,9 +43,9 @@ To change or add effects:
 
 The program file contains commands which adhere to a standard. These commands are specified in a definition file. By this we can create and further develop our own WLED language.
 
-To run this, a tool called Arduino Real Time Interpreter ([ARTI](https://github.com/ewoudwijma/ARTI)) is used. Actually this tool has been made to make Custom effects possible in WLED but can also be used without WLED. The tool is build using compiler technology and can support not only the WLED definition file but 'any' definition file. 
+To run this, a tool called Arduino Real Time Interpreter ([ARTI](https://github.com/ewoudwijma/ARTI)) is used. Actually this tool has been made to make Custom effects possible in WLED but can also be used without WLED. The tool is build using compiler technology and can support not only the WLED definition file but 'any' definition file. Arti will run the following steps sequentially: Lexer, Parser, Semantic Analyzer and Interpreter. The first 3 steps are done once if an affect is selected (SEGENV.call == 0). Interpreter will be executed one time to initialize global variables and functions and then run in a loop executing the function 'renderFrame'. See fx.cpp in the ARTI Github repo.
 
-Another definition file can be created if you want to run commands in another coding language (inspired by [Yacc](https://nl.wikipedia.org/wiki/Yacc)). In the Arti repository pas.json is added as a demo to show an example of another definition file.
+Another definition file can be created if you want to run commands in another coding language (inspired by [Yacc](https://nl.wikipedia.org/wiki/Yacc)). In the Arti Github repository, pas.json is added as a demo to show an example of another definition file.
 
 # More
-* Sr vs ac
+* Currently this has been added in the WLED Soundreactive / dev branch. As this is not limited to the Soundreactive fork, it could also be added to it's upstream repo: WLED AC. This might be a future step. At this moment, Custom effects do not support Soundreactive specific functions (it supports hardly anything at all ;-) ). It probably will support it in the future. Real time constraints for sound require some performance tuning to be done first.
