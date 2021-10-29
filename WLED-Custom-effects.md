@@ -12,7 +12,7 @@ Another disadvantage is that this software is currently (November, 2021) 'experi
 
 # How it works
 
-Program files are uploaded to the file system of WLED (/edit) and after selecting effect 'Custom effect ֍', the file is opened, it’s content is examined and executed. If you want to change the effect, you change the file and upload and run it again.
+Program files are uploaded to the file system of WLED (/edit) and after selecting effect 'Custom effect ⚙️', the file is opened, it’s content is examined and executed. If you want to change the effect, you change the file and upload and run it again.
 
 The program file contains structures like if statements, for loops, assignments, calls (e.g. renderFrame) etc., commands like setPixelcolor and variables like ledCount. Examples can be found [here](https://github.com/ewoudwijma/ARTI/tree/main/Examples).
 
