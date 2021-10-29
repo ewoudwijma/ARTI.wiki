@@ -23,7 +23,7 @@ As this is new functionality the existing WLED user interface is used without mo
 The following steps are needed to run a Custom effect:
 
 * Upload files to /edit: The definition file wled.json and default.wled should be uploaded at minimal (you can find them [here](https://github.com/ewoudwijma/ARTI))
-* Upload this presets.json file to get presets for current examples pre loaded. 
+* Upload [presets.json](https://github.com/ewoudwijma/ARTI/blob/main/presets.json) to /edit to get presets for current examples pre loaded (delete old presets.json in /edit first. Reboot to make them visible in the UI)
 * Select one of the presets. 
 
 NOTE: Currently selecting Custom effects repeatedly will cause a crash / reboot. There must be a memory leak somewhere which has not been found yet...
