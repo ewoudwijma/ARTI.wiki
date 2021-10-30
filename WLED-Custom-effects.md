@@ -62,3 +62,28 @@ To create a new custom effect, insert the following API command in a new preset 
 {"on":true,"bri":128,"transition":7,"mainseg":0,"seg":[{"id":0,"start":0,"stop":30,"grp":1,"spc":0,"of":0,"on":true,"bri":255,"n":"ColorFade","col":[[255,160,0],[0,0,0],[0,0,0]],"fx":187,"sx":128,"ix":128,"f1x":128,"f2x":128,"f3x":128,"pal":0,"sel":true,"rev":false,"rev2D":false,"mi":false,"rot2D":false},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0}]}
 
 (fx:187 is id of the Custom Effect)
+
+# Contribute to further development
+
+## Run on Windows
+* Clone the ARTI repository
+* Run on Windows using CompileAndRunGCC.bat
+* Set the right effect in arti_test.cpp e.g. default.wled
+* Check created parsetree and log file e.g. default.wled.json and default.wled.log
+* Can run on Mac/Linux if CompileAndRunGCC.sh is created
+
+#Develop on windows
+* Use Visual Studio
+* Modify code
+* Run on windows
+
+#Deploy on arduino
+* Use Visual Studio
+* Download latest [WLED SR dev repository](https://github.com/atuline/WLED/tree/dev)
+* Build on arduino. See [link](https://github.com/MoonModules/WLED/wiki/Hardware#software).
+* Mac/Linux 
+
+
+
+* Submit a pull request to ARTI repository
+
