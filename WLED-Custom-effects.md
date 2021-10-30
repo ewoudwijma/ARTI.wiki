@@ -12,7 +12,7 @@ Another disadvantage is that this software is currently (November, 2021) 'experi
 
 # How it works
 
-Program files are uploaded to the file system of WLED (/edit) and after selecting effect 'Custom effect ⚙️', the file is opened, it’s content is examined and executed. If you want to change the effect, you change the file and upload and run it again.
+Program files are uploaded to the file system of WLED (/edit) and after selecting effect '⚙️ Custom Effect', the file is opened, it’s content is examined and executed. If you want to change the effect, you change the file and upload and run it again.
 
 The program file contains structures like if statements, for loops, assignments, calls (e.g. renderFrame) etc., commands like setPixelcolor and variables like ledCount. Examples can be found [here](https://github.com/ewoudwijma/ARTI/tree/main/Examples).
 
@@ -20,7 +20,7 @@ The program file contains structures like if statements, for loops, assignments,
 
 As this is new functionality the existing WLED user interface is used without modifications. In the future changes can be made to make things easier. Currently, Custom effects are build in WLED Soundreactive, latest dev version. See [here](https://github.com/MoonModules/WLED/wiki/Hardware#software) how to compile or install a precompiled bin. (REMARK: Not available yet!!)
 
-The following steps are needed to run a Custom effect:
+The following steps are needed to run a Custom Effect:
 
 * Upload files to /edit: The definition file wled.json and default.wled should be uploaded at minimal (you can find them [here](https://github.com/ewoudwijma/ARTI))
 * Upload [presets.json](https://github.com/ewoudwijma/ARTI/blob/main/presets.json) to /edit to get presets for current examples pre loaded (delete old presets.json in /edit first. Reboot to make them visible in the UI)
@@ -30,8 +30,8 @@ NOTE: Currently selecting Custom effects repeatedly will cause a crash / reboot.
 
 To change or add effects:
 
-* Select effect ‘Custom effect ⚙️’ in the effects tab. The default effect will be executed
-* Change a Custom effect: Go to the Segments tab. The name of the segment defines the filename of the effect to run. the program file (without .json) you want to run, if no name is given the default effect default(.json) will be used 
+* Select effect ‘⚙️ Custom Effect’ in the effects tab. The default effect will be executed
+* Change a Custom Effect: Go to the Segments tab. The name of the segment defines the filename of the effect to run. the program file (without .json) you want to run, if no name is given the default effect default(.json) will be used 
 
 # Current status
 * Only 1 segment
@@ -52,7 +52,7 @@ Another definition file can be created if you want to run commands in another co
 
 # Preset API command
 
-To create a new customeffect, insert the following API command in a new preset and replace "ColorFade" with the prefix of the filename of the custom effect (In this example the filename is ColorFade.wled)
+To create a new custom effect, insert the following API command in a new preset and replace "ColorFade" with the prefix of the filename of the Custom Effect (In this example the filename is ColorFade.wled)
 
 {"on":true,"bri":128,"transition":7,"mainseg":0,"seg":[{"id":0,"start":0,"stop":30,"grp":1,"spc":0,"of":0,"on":true,"bri":255,"n":"ColorFade","col":[[255,160,0],[0,0,0],[0,0,0]],"fx":187,"sx":128,"ix":128,"f1x":128,"f2x":128,"f3x":128,"pal":0,"sel":true,"rev":false,"rev2D":false,"mi":false,"rot2D":false},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0},{"stop":0}]}
 
