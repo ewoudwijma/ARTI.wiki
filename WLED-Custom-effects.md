@@ -34,6 +34,9 @@ To change or add effects:
 * Change a Custom Effect: Go to the Segments tab. The name of the segment defines the filename of the effect to run. the program file (without .json) you want to run, if no name is given the default effect default(.json) will be used 
 
 # Current status
+
+November 2021
+* first release on WLED AC
 * Only 1 segment
 * No sliders
 * Crash if selected again
@@ -43,7 +46,9 @@ To change or add effects:
 
 The program file contains commands which adhere to a standard. These commands are specified in a definition file. By this we can create and further develop our own WLED language.
 
-To run this, a tool called Arduino Real Time Interpreter ([ARTI](https://github.com/ewoudwijma/ARTI)) is used. Actually this tool has been made to make Custom effects possible in WLED but can also be used without WLED. The tool is build using compiler technology and can support not only the WLED definition file but 'any' definition file. Arti will run the following steps sequentially: Lexer, Parser, Semantic Analyzer and Interpreter. The first 3 steps are done once if an affect is selected (SEGENV.call == 0). Interpreter will be executed one time to initialize global variables and functions and then run in a loop executing the function 'renderFrame'. See fx.cpp in the ARTI Github repo.
+To run this, a tool called Arduino Real Time Interpreter ([ARTI](https://github.com/ewoudwijma/ARTI)) is used. Actually this tool has been made to make Custom effects possible in WLED but can also be used without WLED. The tool is build using compiler technology and can support not only the WLED definition file but 'any' definition file. 
+
+Arti will run the following steps sequentially: Lexer, Parser, Semantic Analyzer and Interpreter. The first 3 steps are done once if an affect is selected (SEGENV.call == 0). Interpreter will be executed one time to initialize global variables and functions and then run in a loop executing the function 'renderFrame'. See fx.cpp in the ARTI Github repo.
 
 Another definition file can be created if you want to run commands in another coding language (inspired by [Yacc](https://nl.wikipedia.org/wiki/Yacc)). In the Arti Github repository, pas.json is added as a demo to show an example of another definition file.
 
