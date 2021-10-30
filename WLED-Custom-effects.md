@@ -72,18 +72,17 @@ To create a new custom effect, insert the following API command in a new preset 
 * Check created parsetree and log file e.g. default.wled.json and default.wled.log
 * Can run on Mac/Linux if CompileAndRunGCC.sh is created
 
-#Develop on windows
+## Deploy on windows
 * Use Visual Studio
 * Modify code
 * Run on windows
 
-#Deploy on arduino
+## Deploy on Arduino
 * Use Visual Studio
 * Download latest [WLED SR dev repository](https://github.com/atuline/WLED/tree/dev)
+* Copy your arti.h / arti_wled_plugin.h to the repository. Upload your wled.json or <effect>.wled to /edit
 * Build on arduino. See [link](https://github.com/MoonModules/WLED/wiki/Hardware#software).
-* Mac/Linux 
 
-
-
-* Submit a pull request to ARTI repository
+## Contribute
+* Submit a pull request from your clone to the upstream ARTI repository
 
