@@ -48,7 +48,7 @@ NOTE: Currently selecting Custom effects repeatedly will cause a crash / reboot.
 # Current status
 
 November 2021
-* first release on WLED AC
+* first release on WLED SR / dev branch
 * Only 1 segment
 * No sliders
 * Crash if selected again
