@@ -16,6 +16,16 @@ Program files are uploaded to the file system of WLED (/edit) and after selectin
 
 The program file contains structures like if statements, for loops, assignments, calls (e.g. renderFrame) etc., commands like setPixelcolor and variables like ledCount. Examples can be found [here](https://github.com/ewoudwijma/ARTI/tree/main/Examples).
 
+`program ColorRandom`
+`{`
+   `function renderFrame() {`
+      `for (i = 0; i < ledCount; i = i + 1) {`
+         `color = random()`
+         `setPixelColor(i, color)`
+      `}`
+   `}`
+`}`
+
 # User interface
 
 As this is new functionality the existing WLED user interface is used without modifications. In the future changes can be made to make things easier. Currently, Custom effects are build in WLED Soundreactive, latest dev version. See [here](https://github.com/MoonModules/WLED/wiki/Hardware#software) how to compile or install a precompiled bin. (REMARK: Not available yet!!)
