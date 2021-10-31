@@ -104,13 +104,14 @@ To create a new custom effect, insert the following API command in a new preset 
 
 ## Deploy on windows
 * Use Visual Studio
+* Open the repo folder
 * Modify code
-* Run on windows
+* Run on windows using CompileAndRunGCC.sh
 
 ## Deploy on Arduino
 * Use Visual Studio
 * Download latest [WLED SR dev repository](https://github.com/atuline/WLED/tree/dev)
-* Copy your arti.h / arti_wled_plugin.h to the repository. Upload your wled.json or <effect>.wled to /edit
+* Copy your arti.h / arti_wled_plugin.h to the repository (wled00/src/dependencies/arti). Upload your wled.json or <effect>.wled to /edit
 * Build on arduino. See [link](https://github.com/MoonModules/WLED/wiki/Hardware#software).
 
 ## Contribute
