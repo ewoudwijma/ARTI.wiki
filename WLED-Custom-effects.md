@@ -55,7 +55,7 @@ To change or add effects:
 
 ![Custom effect](https://github.com/ewoudwijma/ARTI/blob/main/Images/CustomEffect.PNG?raw=true)
 
-* Change a Custom Effect: Go to the Segments tab. The name of the segment defines the filename of the effect to run. the program file (without .json) you want to run, if no name is given the default effect default(.json) will be used 
+* Change a Custom Effect: Go to the Segments tab. The name of the segment defines the filename of the effect to run. the program file (without .wled) you want to run, if no name is given the default effect default(.wled) will be used 
 
 ![Segment name](https://github.com/ewoudwijma/ARTI/blob/main/Images/SegmentName.PNG?raw=true)
 
