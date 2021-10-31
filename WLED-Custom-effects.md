@@ -31,6 +31,7 @@ NOTE: Currently selecting Custom effects repeatedly will cause a crash / reboot.
 To change or add effects:
 
 * Select effect ‘⚙️ Custom Effect’ in the effects tab. The default effect will be executed
+![Custom effect](https://github.com/ewoudwijma/ARTI/blob/main/Images/CustomEffect.PNG?raw=true)
 * Change a Custom Effect: Go to the Segments tab. The name of the segment defines the filename of the effect to run. the program file (without .json) you want to run, if no name is given the default effect default(.json) will be used 
 
 # Current status
