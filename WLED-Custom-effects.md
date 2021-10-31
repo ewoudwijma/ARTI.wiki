@@ -8,7 +8,7 @@ The big advantage of this is that effects are not limited by what is made by WLE
 
 A disadvantage is that the file needs to be loaded, examined and then run in real time. This takes more time then coding it directly into the WLED code.
 
-Another disadvantage is that this software is currently (November, 2021) 'experimental' meaning that it has just been released and is not finished by far. But it is open source so everybody can help to develop this further ;-)
+Another disadvantage is that this software is currently (November, 2021) 'experimental' meaning that it has just been released and is not finished by far. But, as it is open source, everybody can help to develop this further ;-)
 
 # How it works
 
