@@ -24,7 +24,7 @@ The following steps are needed to run a Custom Effect:
 
 * Upload files to /edit: The definition file wled.json and default.wled should be uploaded at minimal (you can find them [here](https://github.com/ewoudwijma/ARTI))
 ![Slash Edit](https://github.com/ewoudwijma/ARTI/blob/main/Images/SlashEditPNG.PNG?raw=true)
-* Upload [presets.json](https://github.com/ewoudwijma/ARTI/blob/main/presets.json) to /edit to get presets for current examples pre loaded (delete old presets.json in /edit first. Reboot to make them visible in the UI)
+* Upload [presets.json](https://github.com/ewoudwijma/ARTI/tree/main/wled) to /edit to get presets for current examples pre loaded (delete old presets.json in /edit first. Reboot to make them visible in the UI)
 * Select one of the presets. 
 
 ![Examples presets](https://github.com/ewoudwijma/ARTI/blob/main/Images/ExamplesPreset.PNG?raw=true)
