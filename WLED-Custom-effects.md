@@ -51,7 +51,7 @@ The following steps are needed to run a Custom Effect:
 
 To change or add effects:
 
-* Select effect ‘⚙️ Custom Effect’ in the effects tab. The default effect will be executed
+* Select effect ‘⚙️ Custom Effect’ in the effects tab. The default effect (default.wled) will be executed if present in /edit.
 
 ![Custom effect](https://github.com/ewoudwijma/ARTI/blob/main/Images/CustomEffect.PNG?raw=true)
 
