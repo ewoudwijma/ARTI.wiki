@@ -17,9 +17,13 @@ Program files are uploaded to the file system of WLED (/edit) and after selectin
 The program file contains structures like if statements, for loops, assignments, calls (e.g. renderFrame) etc., commands like setPixelcolor and variables like ledCount. Examples can be found [here](https://github.com/ewoudwijma/ARTI/tree/main/Examples).
 
 `program ColorRandom`
+
 `{`
+
    `function renderFrame() {`
+
       `for (i = 0; i < ledCount; i = i + 1) {`
+
          `color = random()`
          `setPixelColor(i, color)`
       `}`
