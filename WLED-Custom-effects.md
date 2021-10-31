@@ -34,7 +34,7 @@ The program file contains structures like if statements, for loops, assignments,
 
 `}`
 
-More examples can be found [here](https://github.com/ewoudwijma/ARTI/tree/main/Examples).
+More examples can be found [here](https://github.com/ewoudwijma/ARTI/tree/main/wled/Examples).
 
 # User interface
 
