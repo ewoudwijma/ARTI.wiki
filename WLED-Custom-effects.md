@@ -1,5 +1,3 @@
-!!! THIS PAGE UNDER CONSTRUCTION !!!
-
 # Custom effects
 
 Custom effects are effects which are not hard coded in the WLED repository but specified by a file (program file).
