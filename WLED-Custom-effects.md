@@ -26,6 +26,7 @@ The following steps are needed to run a Custom Effect:
 ![Slash Edit](https://github.com/ewoudwijma/ARTI/blob/main/Images/SlashEditPNG.PNG?raw=true)
 * Upload [presets.json](https://github.com/ewoudwijma/ARTI/blob/main/presets.json) to /edit to get presets for current examples pre loaded (delete old presets.json in /edit first. Reboot to make them visible in the UI)
 * Select one of the presets. 
+
 ![Examples presets](https://github.com/ewoudwijma/ARTI/blob/main/Images/ExamplesPreset.PNG?raw=true)
 
 NOTE: Currently selecting Custom effects repeatedly will cause a crash / reboot. There must be a memory leak somewhere which has not been found yet...
