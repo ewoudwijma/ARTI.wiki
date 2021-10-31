@@ -74,7 +74,7 @@ November 2021
 
 # How it works in detail
 
-The program file contains commands which adhere to a standard. These commands are specified in a definition file. By this we can create and further develop our own WLED language.
+The program file contains commands which adhere to a standard. These commands are specified in a definition file called wled.json. By this we can create and further develop our own WLED language.
 
 To run this, a tool called Arduino Real Time Interpreter ([ARTI](https://github.com/ewoudwijma/ARTI)) is used. Actually this tool has been made to make Custom effects possible in WLED but can also be used without WLED. The tool is build using compiler technology and can support not only the WLED definition file but 'any' definition file. 
 
