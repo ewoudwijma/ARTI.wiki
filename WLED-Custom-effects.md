@@ -61,7 +61,7 @@ To change or add effects:
 
 ![Segment name](https://github.com/ewoudwijma/ARTI/blob/main/Images/SegmentName.PNG?raw=true)
 
-NOTE: Currently selecting Custom effects repeatedly will cause a crash / reboot. There must be a memory leak somewhere which has not been found yet... Therefore, above steps will not always work well. Alternatively edit / upload the presets.json file or edit API Commands directly:
+NOTE: Currently selecting Custom effects repeatedly will cause a crash / reboot. There must be a memory leak somewhere which has not been found yet... Therefore, above steps will not always work well. Alternatively edit / upload the presets.json file or edit API Commands directly, see [below](#preset-api-command):
 
 ![Preset](https://github.com/ewoudwijma/ARTI/blob/main/Images/Preset.PNG?raw=true)
 
